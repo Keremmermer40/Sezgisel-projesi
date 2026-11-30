@@ -157,6 +157,8 @@ def dogrulama_calistir(tekrar=20, butce=50000, populasyon=30, tohum=2026,
     cikti = (Path(cikti) if cikti else KOK / "sonuclar/knapsack").resolve()
     if cikti.is_relative_to((KOK / "Makaleler").resolve()):
         raise ValueError("Makaleler klasörüne sonuç yazılamaz.")
+    if cikti.exists() and any(cikti.iterdir()):
+        raise ValueError("Çıktı klasörü dolu. Eski sonuçları korumak için yeni --cikti seçin.")
     cikti.mkdir(parents=True, exist_ok=True)
     ayarlar = {"calisma_durumu": "tamamlanmadi", "baslangic_UTC": datetime.now(timezone.utc).isoformat(),
                "problemler": [k["paper_id"] for k in secilenler],
@@ -254,7 +256,7 @@ def dogrulama_calistir(tekrar=20, butce=50000, populasyon=30, tohum=2026,
     eksen.bar(x + 0.18, [100 * (r["optimum_DP"] - r["makale_HDE_ortalama_Tablo10"]) / r["optimum_DP"]
                          for r in ozet], 0.36, label="Makale Tablo 10 (referans)")
     eksen.set(xticks=x, xticklabels=[r["problem"] for r in ozet], ylabel="Optimumdan ortalama sapma (%)",
-              title="HDE karşılaştırması - uygulama belirsizlikleri README'de")
+              title="HDE karşılaştırması - uygulama belirsizlikleri Doğrulama Raporu'nda")
     eksen.legend()
     eksen.grid(axis="y", alpha=0.25)
     fig.tight_layout()

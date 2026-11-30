@@ -1,10 +1,19 @@
 # HDE Algoritmasının 0/1 Knapsack Problemi İçin Python Uygulaması ve Doğrulama Raporu
 
+| Öğrenci bilgisi | Değer |
+|---|---|
+| Ad Soyad | Hacı Kerem Mermer |
+| Öğrenci Numarası | 23118080769 |
+| Üniversite | Gazi Üniversitesi |
+| Bölüm | Bilgisayar Mühendisliği |
+| Sınıf | 3. Sınıf |
+| Ders | Sezgisel Optimizasyon Algoritmaları |
+
 ## 1. Amaç ve doğrulama kapsamı
 
 Bu rapor, Abdel-Basset ve diğerlerinin (2024) çalışmasındaki HDE yönteminin Python ile yeniden gerçekleştirilmesini ve kayıtlı deney sonuçlarının denetimini açıklar [1]. Amaç, açıklanmış bir uygulamanın matematiksel tutarlılığını, çözüm uygunluğunu ve bilinen optimumlara yakınlığını değerlendirmektir. Makalenin yazar koduna ulaşılamadığı ve bazı uygulama ayrıntıları belirsiz olduğu için birebir yazar uygulamasının yeniden üretildiği iddia edilmez.
 
-Uygulama [knapsack.py](../knapsack.py), deney ve kesin değer kontrolü [dogrulama.py](../dogrulama.py) dosyalarındadır. Dört temel Python dosyası dışında yeni bir uygulama modülü veya sınıf kullanılmamıştır. Kaynak PDF'ler değiştirilmemiştir.
+Uygulama [knapsack.py](../knapsack.py), deney ve kesin değer kontrolü [dogrulama.py](../dogrulama.py) dosyalarındadır.
 
 Bu rapordaki “Python sonucu”, kayıtlı gerçek bir koşudan hesaplanan değerdir. “Makale referansı”, kaynak çalışmanın Tablo 10'undan aktarılan HDE ortalamasıdır. İki tür değer tablolarda ayrı sütunlarda verilir. MKP, çok seçimli knapsack, kaynak tahsisi ve kriptosistem deneyleri ilk makalede bulunmakla birlikte bu projenin deney kapsamı KP01 ile sınırlıdır.
 
@@ -210,9 +219,9 @@ Tablo 3'ün `F=0.5` seçeneği, ana deneyden ayrı olarak K150, K250 ve K3100'da
 
 Bu kayıtlı alt deneyde sabit ölçek seçeneği ana uyarlamalı seçenekten daha yüksek ortalama sapma vermiştir. Beş koşulu sınırlı inceleme, bütün problem ailesi için parametre üstünlüğü iddiası değildir. Başarısız koşular tablodan çıkarılmamıştır.
 
-## 8. Doğruluk denetimleri ve giderilen hatalar
+## 8. Önceki doğrulama denetimleri
 
-Denetim özeti [kontrol_ozeti.json](../sonuclar/kontroller/kontrol_ozeti.json) dosyasındadır. Kaynak makalelerin bütün 25 ve 15 sayfası incelenmiş, kritik denklem/algoritma/tablolar görsel olarak kontrol edilmiştir. Dört Python dosyası terminalde çalıştırılmıştır.
+Aşağıdaki testler ve düzeltmeler önceki doğrulama sürecine aittir; denetim özeti [kontrol_ozeti.json](../sonuclar/kontroller/kontrol_ozeti.json) dosyasındadır. Bu süreçte kaynak makalelerin bütün 25 ve 15 sayfası incelenmiş, kritik denklem/algoritma/tablolar görsel olarak kontrol edilmiştir. Dört Python dosyası terminalde çalıştırılmıştır.
 
 - RO2'nin büyük/küçük ağırlıklarda basamak kaybı nedeniyle uygunsuz çözüm döndürmesi düzeltildi. `p=[1,1,1]`, `w=[1e16,1,1]`, `C=1.5` için eski yük 2 hatası giderildi.
 - Sonlu girdilerden hesaplanan sonsuz kârın başarı olarak dönmesi engellendi.
@@ -234,7 +243,7 @@ Yeni koşularda `ayarlar.json` parametreleri, seçilen problem kimliklerini, kod
 .venv\Scripts\python.exe dogrulama.py --tekrar 5 --problemler K150 K250 K3100 --olcekleme tablo --cikti sonuclar/knapsack_F05_yeni_kosu
 ```
 
-Yeni çıktılar için ayrı klasör seçmek eski deney kayıtlarını korur. Aynı paket sürümleri ve tohumlar aynı çözüm geçmişini üretmek içindir; duvar süresinin birebir aynı olması beklenmez. Deneylerdeki çalışma zamanı kısıt kontrolleri `python -O` ile kapanmaz. Assert kullanan kısa kontrol paketleri `-O` altında başarı yazdırmak yerine çalışmayı reddeder.
+Deney komutları dolu çıktı klasörünü reddeder; yeni çalıştırmalarda `--cikti` ile yeni veya boş bir klasör seçilir. Aynı paket sürümleri ve tohumlar aynı çözüm geçmişini üretmek içindir; duvar süresinin birebir aynı olması beklenmez. Deneylerdeki çalışma zamanı kısıt kontrolleri `python -O` ile kapanmaz. Assert kullanan kısa kontrol paketleri `-O` altında başarı yazdırmak yerine çalışmayı reddeder.
 
 ## 10. Sonuç ve kanıt sınırı
 

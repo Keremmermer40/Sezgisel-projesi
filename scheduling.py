@@ -97,8 +97,8 @@ def neh(b, r, w, t0=1):
         sira = adaylar[int(np.argmin(degerler))]
     deger = min(degerler)
     # Kısmi amaç değerleri, farklı sayıda iş içerdikleri için tam çözüm
-    # yakınsaması değildir. Eksik noktaları NaN bırak; son n tam adayın
-    # o ana kadarki en iyisini yaz. Nihai sonucu geçmişe kopyalama.
+    # yakınsaması değildir. Eksik noktaları NaN bırak; son n tam ekleme
+    # adayının yalnız bu aşama içindeki birikimli minimumunu yaz.
     gecmis = (ilk["yakinsama"].tolist() + [np.nan] * (sayac - 4 - len(b))
               + np.minimum.accumulate(degerler).tolist())
     return {"cozum": np.asarray(sira, dtype=int), "deger": deger,

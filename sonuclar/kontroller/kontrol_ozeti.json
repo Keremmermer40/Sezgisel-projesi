@@ -1,10 +1,10 @@
 {
   "denetim_turu": "Yeniden matematik, sayisal sonuc ve deney protokolu denetimi",
   "guncel_kod_sha256": {
-    "deneyler.py": "9ed44257f7f7a2d6a47acded5ba9edfd1ac5ed5530d7c195d1be8df4d2025879",
-    "dogrulama.py": "48b6cb636b3ba23a76fe32adc757f5325c4a697343e45af7f2e58dcae9affaaf",
-    "knapsack.py": "91fd3312d95deae1e1011b1e2697e07005d4814e588375a0b6f5ddaa70c13e66",
-    "scheduling.py": "ed91e803485e04a88544146c5d86afcfcf84101dade92f51e403b69f30180a32"
+    "deneyler.py": "2c1e350de3eefe613c06d9b71c7ded08faa2d992f30a7255082574641b2f8184",
+    "dogrulama.py": "f4a06aed139c8521a11d620631402b187ba2a88d436a2a19fced1bb89aff0e4b",
+    "knapsack.py": "0feb63a6b1587cd89a9b702870ecf24990c57fe18a2c31997aa29a2c313885bd",
+    "scheduling.py": "c0afc69f4b68b9be7d6060349f7804080002e4d4207859f908124595d3e3bf34"
   },
   "duzeltilen_hatalar": [
     "RO2 basamak kaybi ile kapasite ihlali",
@@ -84,8 +84,8 @@
     "kayitli_alt_deney_sonuclari": "KONTROL_EDILDI",
     "ikinci_makale_1080_ornek_tam_deney": "CALISTIRILMADI",
     "bilimsel_makale_formatinda_rapor": "MARKDOWN_HAZIR - raporlar/Proje_Raporu.md",
-    "butunlesik_sunum": "22_SLAYT_MARKDOWN_ICERIK_VERI_NOT_VE7GRAFIK_HAZIR - gercek PPTX uretilmedi",
-    "dogrulama_raporu": "README denetim bolumu ve bu JSON"
+    "butunlesik_sunum": "PDF_HAZIR - Proje Sunumu/Proje Sunumu.pdf (15 sayfa)",
+    "dogrulama_raporu": "MARKDOWN_HAZIR - raporlar/Dogrulama_Raporu.md"
   },
   "terminal_son_kontrol": {
     "py_compile_4dosya": "GECTI",
@@ -107,7 +107,7 @@
   "son_teslim": {
     "python_dosyasi": 4,
     "sinif_yeni_modul": false,
-    "knapsack_py_degistirilmedi": true,
+    "knapsack_py_degistirilmedi": false,
     "kaynak_PDFler_degistirilmedi": true,
     "temel_HDE_eski_kod_karsilastirmasi": 40,
     "temel_HDE_eski_kayit_eslesmesi": 150,
@@ -122,17 +122,33 @@
     "tanilama_satiri": 2850,
     "gercek_FE_cagrisi_tek_cift_butce": "GECTI",
     "temiz_kopyada_benchmark_indirme_SHA256_ve_calistirma": "GECTI - K110",
-    "slayt_ve_konusma_notu": [
-      22,
-      22
-    ],
-    "sunum_grafigi": 7,
     "bagimliliklar": {
       "numpy": "2.5.5",
       "matplotlib": "3.11.2"
     },
-    "github_repo_push_lisans_secimi": "YAPILMADI",
     "tam_1080_ornek": "CALISTIRILMADI",
-    "yazar_HDE_birebir": "DOGRULANAMADI"
+    "yazar_HDE_birebir": "DOGRULANAMADI",
+    "knapsack_algoritmasi_degistirilmedi": true,
+    "sunum_PDF": "Proje Sunumu/Proje Sunumu.pdf",
+    "sunum_sayfa_sayisi": 15
+  },
+  "denetim_kayitlari_hakkinda": "Önceki bilimsel deney ve doğrulama kayıtları korunmuştur; bu düzenlemede yeniden çalıştırılan kontroller son_duzenleme_kontrolu alanındadır. guncel_kod_sha256 mevcut dosyaları gösterir; deney ayarlarındaki tarihsel kod özetleri değiştirilmemiştir.",
+  "son_duzenleme_kontrolu": {
+    "tarih": "2026-11-30",
+    "kapsam": "Dolu çıktı klasörünü koruma, belge ve öğrenci bilgilerini düzenleme; mevcut deney sonuçları yeniden oluşturulmadı.",
+    "sozdizimi": "4/4 GECTI",
+    "algoritma_AST": "GECTI - çıktı klasörü kontrolleri, açıklama ve grafik başlığı dışında kod yapısı aynı",
+    "once_sonra_karsilastirma": "24/24 GECTI - çözüm, amaç, FE, yakınsama ve tanılama aynı; duvar süresi karşılaştırılmadı",
+    "mevcut_kontrol_paketleri": "Knapsack ve scheduling GECTI",
+    "dolu_cikti_koruma": "2/2 GECTI - geçici dolu klasörde eski dosyaların baytları korundu",
+    "gecici_klasorde_kisa_deney": "Knapsack K110: 1 koşu, 20 FE; scheduling n=3: 3 sentetik örnek, stokastik koşu başına 30 FE; ikisi de tamamlandı",
+    "dosya_butunlugu": "123/123 korunan deney, veri, PDF ve kurulum dosyasının SHA256 özeti değişmedi",
+    "markdown_yerel_baglanti": "39/39 GECTI",
+    "rapor_formul_ve_bilimsel_tablolari": "DEGISTIRILMEDI",
+    "ogrenci_bilgileri": "İki raporda ve sunum kapağında doğrulandı",
+    "sunum_PDF_ustveri_uyusmazligi": "Author alanında Hacı Ekrem Mermer yazıyor; kapakta Hacı Kerem Mermer. PDF değiştirilmedi; kullanıcıya bildirildi.",
+    "git_diff_check": "GECTI",
+    "pip_check": "GECTI",
+    "commit_push": "YAPILMADI"
   }
 }

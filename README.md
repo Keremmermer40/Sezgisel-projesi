@@ -17,7 +17,8 @@ dogrulama.py      Benchmark edinme, kesin DP, makale karşılaştırması
 scheduling.py    Amaç, UB, NEH, SA, temel HDE ve ayrı HDE_Y
 deneyler.py      Deneyler ve eşleştirilmiş performans incelemesi
 requirements.txt Sabitlenmiş iki çalışma zamanı bağımlılığı
-raporlar/        Doğrulama Raporu ve bilimsel biçimde Proje Raporu
+raporlar/        Doğrulama Raporu ve Proje Raporu
+Proje Sunumu/    PDF sunum
 sonuclar/        Ham koşular, istatistikler, ayarlar, kaynak kayıtları
 Makaleler/       Yerel PDF'ler; Git'e dahil edilmez
 ```
@@ -48,7 +49,7 @@ Windows'ta `python` bulunmuyorsa kurulu yorumlayıcının tam yolunu veya `py -3
 .venv\Scripts\python.exe deneyler.py --performans-incele --cikti sonuclar/performans_yeni
 ```
 
-Knapsack varsayılanı 12 örnek × 20 koşu × 50.000 FE. Sıralama varsayılanı 30 sentetik örnek, stokastik yöntem başına beş tekrar ve 4000 FE. UB/NEH birer deterministik geçiştir. Performans incelemesi kaynak klasörünü `--kaynak` ile seçer ve dolu çıktı klasörünü reddeder. `--kaynak` için proje içindeki sonuç klasörlerini kullanın. Uzun kaynak bütçesi `deneyler.py --butce 0`; kaynak boyut/dağılım sayıları `--makale` ile seçilir. 1080 örnekli tam deney teslimde çalıştırılmadı.
+Knapsack varsayılanı 12 örnek × 20 koşu × 50.000 FE. Sıralama varsayılanı 30 sentetik örnek, stokastik yöntem başına beş tekrar ve 4000 FE. UB/NEH birer deterministik geçiştir. Bütün deney komutları dolu çıktı klasörünü reddeder; her yeni deneyde `--cikti` ile yeni veya boş bir klasör seçin. Performans incelemesi kaynak klasörünü `--kaynak` ile seçer; proje içindeki sonuç klasörlerini kullanın. Uzun kaynak bütçesi `deneyler.py --butce 0 --cikti sonuclar/scheduling_uzun_yeni`; kaynak boyut/dağılım sayıları `--makale` ile seçilir. 1080 örnekli tam deney çalıştırılmadı.
 
 ## Gerçek sonuçların özeti
 
@@ -70,21 +71,20 @@ HDE_Y, 150 eşleşmenin 63'ünde daha iyi, 20'sinde daha kötü, 67'sinde eşitt
 
 ![Eşleştirilmiş performans incelemesi](sonuclar/scheduling_iyilestirme/karsilastirma.png)
 
-## Raporlar
+## Raporlar ve sunum
 
 - [Doğrulama Raporu](raporlar/Dogrulama_Raporu.md): denklem-kod eşlemesi, varsayımlar, RO2, makale/Python tabloları ve denetimler.
 - [Proje Raporu](raporlar/Proje_Raporu.md): bilimsel makale düzeni, modeller, uyarlama, deneyler, tartışma ve kaynakça.
-
-Sunum daha sonra ayrıca eklenecektir.
+- [Proje Sunumu](Proje%20Sunumu/Proje%20Sunumu.pdf): PDF sunum.
 
 ## Bilimsel sınırlar
 
-İlk makalede F, V3 payı, genotip, N ve bazı ayrıntılar belirsizdir. Yazar koduyla birebir eşdeğerlik kanıtlanmadı. Benchmarkların n/C/DP optimumu kaynakla eşleşir; yazarların tam dizileri bağımsız doğrulanamadı. İkinci problem verileri aynı dağılımlardan yeni sentetik örneklerdir. **BKS kesin optimum değildir.** Eski knapsack ara SD'leri koşu geçmişlerinden yeniden kurulamıyor. Eski süreler ortak CPU yükünden etkilenmiştir. Yeni süreler de kontrollü hız üstünlüğü veya istatistiksel anlamlılık kanıtı değildir. HDE_Y için bağımsız test kümesi yoktur. Önceki README'nin ayrıntılı bilimsel açıklamaları raporlarda korunur.
+İlk makalede F, V3 payı, genotip, N ve bazı ayrıntılar belirsizdir. Yazar koduyla birebir eşdeğerlik kanıtlanmadı. Benchmarkların n/C/DP optimumu kaynakla eşleşir; yazarların tam dizileri bağımsız doğrulanamadı. İkinci problem verileri aynı dağılımlardan yeni sentetik örneklerdir. **BKS kesin optimum değildir.** Eski knapsack ara SD'leri koşu geçmişlerinden yeniden kurulamıyor. Eski süreler ortak CPU yükünden etkilenmiştir. Yeni süreler de kontrollü hız üstünlüğü veya istatistiksel anlamlılık kanıtı değildir. HDE_Y için bağımsız test kümesi yoktur.
 
 ## GitHub paylaşımı ve veri durumu
 
-.gitignore; sanal ortamı, önbellekleri, geçici dosyaları, ön deneme ve ayrıntılı kontrol çıktılarını, yaygın gizli bilgi dosyalarını, kaynak PDF'leri ve ham benchmarkları dışarıda bırakır. Dosyalar bilgisayardan silinmez. Paylaşım paketi: dört Python dosyası, README, requirements, .gitignore, iki rapor, tamamlanan deneylerin CSV/grafik/ayar dosyaları, sentetik sıralama verileri, kontrol özeti ve benchmark kaynak kaydıdır. [Tam dosya listesi](sonuclar/teslim_kontrolu.json).
+.gitignore; sanal ortamı, önbellekleri, geçici dosyaları, ön deneme ve ayrıntılı kontrol çıktılarını, yaygın gizli bilgi dosyalarını, kaynak makalelerin PDF'lerini ve ham benchmarkları Git dışında tutar. Yerel kaynaklar korunur. Deney kayıtları, sentetik sıralama verileri, kontrol özeti ve benchmark kaynak kaydı proje içindedir.
 
 [Benchmark aynası](https://github.com/QuDataAI/CONGA) kökünde [MIT lisansı](https://github.com/QuDataAI/CONGA/blob/main/LICENSE) vardır. Üçüncü taraf Pisinger benchmarklarının özgün yeniden dağıtım kapsamı ayrıca doğrulanamadığından ham eşya dosyaları pakete alınmadı. URL, dosya adı ve SHA256 kayıtları korunur. İndirme, paylaşım izninin otomatik kanıtı değildir.
 
-Bu proje için lisans seçilmedi. GitHub'da depo oluşturulmadı veya push yapılmadı. Kaynakça yukarıdaki DOI bağlantılarında ve raporlardadır.
+Bu proje için lisans seçilmedi. Kaynakça yukarıdaki DOI bağlantılarında ve raporlardadır.

@@ -45,6 +45,8 @@ def deneyleri_calistir(boyutlar=(6, 8, 15, 30, 40), ornek_sayisi=2, tekrar=5,
     cikti = (Path(cikti) if cikti else KOK / "sonuclar/scheduling").resolve()
     if cikti.is_relative_to((KOK / "Makaleler").resolve()):
         raise ValueError("Makaleler klasörüne sonuç yazılamaz.")
+    if cikti.exists() and any(cikti.iterdir()):
+        raise ValueError("Çıktı klasörü dolu. Eski sonuçları korumak için yeni --cikti seçin.")
     birlesimler = ([(i, j) for i in range(3) for j in range(3)] if tam_kombinasyon
                    else [(0, 0), (1, 1), (2, 2)])
     cikti.mkdir(parents=True, exist_ok=True)

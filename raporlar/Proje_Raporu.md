@@ -1,5 +1,14 @@
 # HDE'nin 0/1 Knapsack Probleminden Oransal Bozulmalı Tek Makine İş Sıralamasına Uyarlanması
 
+| Öğrenci bilgisi | Değer |
+|---|---|
+| Ad Soyad | Hacı Kerem Mermer |
+| Öğrenci Numarası | 23118080769 |
+| Üniversite | Gazi Üniversitesi |
+| Bölüm | Bilgisayar Mühendisliği |
+| Sınıf | 3. Sınıf |
+| Ders | Sezgisel Optimizasyon Algoritmaları |
+
 ## Öz
 
 Bu çalışma, hibrit diferansiyel evrim (HDE) yaklaşımının iki ayrık optimizasyon problemindeki kullanımını inceler. İlk aşamada, Abdel-Basset ve diğerlerinin HDE yöntemi açıklanan uygulama varsayımlarıyla Python'da yeniden gerçekleştirilmiştir. On iki gerçek knapsack benchmarkında 20'şer koşu ve 50.000 amaç fonksiyonu değerlendirmesi kullanılmıştır. Kayıtlı 240 koşunun 218'i kesin optimuma ulaşmıştır. İkinci aşamada yöntem, Lv ve diğerlerinin hazır olma zamanlı ve oransal bozulmalı tek makine problemine aktarılmıştır. Sürekli anahtarların sıralanmasıyla geçerli iş permütasyonları elde edilmiştir. Otuz sentetik örnekte temel HDE, UB, NEH ve SA karşılaştırılmıştır. Küçük örnekler kesin taramayla doğrulanırken büyük örnekler için en iyi bilinen değer (BKS) kullanılmıştır. Temel HDE büyük boyutlarda SA ve NEH'nin gerisinde kalmıştır. Bu davranışı incelemek için yalnız yerel ekleme operatörünü değiştiren ayrı bir HDE_Y varyantı tanımlanmıştır. Kaynak belirsizlikleri, veri türleri, tamamlanmış deneyler ve yeniden üretim sınırları ayrı gösterilmiştir. Çalışma, özgün yazar uygulamasının birebir yeniden üretildiği veya herhangi bir yöntemin bütün problem ailesinde üstün olduğu iddiasını taşımaz.
@@ -12,7 +21,7 @@ Eşleştirilmiş 150 tohum çiftinde HDE_Y, 63 daha iyi, 67 eşit ve 20 daha kö
 
 Bir optimizasyon yöntemini başka probleme aktarmak, amaç fonksiyonunu değiştirmekten daha fazlasını gerektirir. Çözümün temsili, uygunluk koşulları ve yerel aramanın etkisi de değişir. Bu projede aynı sürekli DE çekirdeğinin ikili eşya seçimi ve iş permütasyonu üzerinde nasıl davrandığı incelenmiştir.
 
-Amaçlar, ilk makaledeki HDE bileşenlerini anlaşılır bir Python uygulamasına dönüştürmek, sonuçları bilinen optimumlarla kontrol etmek, yöntemi ikinci makalenin modeline uyarlamak ve karşılaştırılabilir gerçek deney kayıtları üretmektir. Yazılım dört Python dosyasıyla, fonksiyon tabanlı biçimde geliştirilmiştir. NumPy, Matplotlib ve standart kütüphane dışında çalışma zamanı bağımlılığı yoktur. Sınıf, veritabanı, arayüz veya web uygulaması bulunmaz.
+Amaçlar, ilk makaledeki HDE bileşenlerini anlaşılır bir Python uygulamasına dönüştürmek, sonuçları bilinen optimumlarla kontrol etmek, yöntemi ikinci makalenin modeline uyarlamak ve karşılaştırılabilir gerçek deney kayıtları üretmektir. Yazılım dört Python dosyasıyla, fonksiyon tabanlı biçimde geliştirilmiştir. NumPy, Matplotlib ve standart kütüphane dışında çalışma zamanı bağımlılığı yoktur.
 
 ## 2. Literatür araştırması
 
@@ -24,7 +33,7 @@ Rastgele anahtarlar, ekleme komşuluğu ve UB ile başlatmanın HDE ile birlikte
 
 ## 3. Yöntem ve metodoloji
 
-Çalışma sırasıyla kaynak incelemesi, knapsack uygulaması, kesin optimumla denetim, iş sıralama uyarlaması, eşit değerlendirme bütçeli deneyler ve sonuçların bağımsız aritmetik kontrolünden oluşur. Ana veriler ve önceki sonuçlar korunmuştur. Yeni yöntem farklı isimle ve farklı çıktı klasöründe değerlendirilir.
+Çalışma sırasıyla kaynak incelemesi, knapsack uygulaması, kesin optimumla denetim, iş sıralama uyarlaması, eşit değerlendirme bütçeli deneyler ve sonuçların bağımsız aritmetik kontrolünden oluşur. HDE_Y varyantı ayrı bir deneyde değerlendirilir.
 
 | Dosya | Sorumluluk |
 |---|---|
@@ -33,7 +42,7 @@ Rastgele anahtarlar, ekleme komşuluğu ve UB ile başlatmanın HDE ile birlikte
 | [scheduling.py](../scheduling.py) | Amaç fonksiyonu, UB, NEH, SA, temel HDE ve ayrı HDE_Y seçeneği |
 | [deneyler.py](../deneyler.py) | Sentetik deneyler ve kayıtlı örnek/tohumlarla eşleştirilmiş yöntem incelemesi |
 
-Birinci makalenin HDE kodu bu son teslim çalışmasında değiştirilmemiştir. Ayrıntılı denklem-kod eşlemesi, RO2 örneği ve 12 satırlık makale karşılaştırması [Doğrulama Raporu](Dogrulama_Raporu.md) içindedir. Önceki README'nin teknik açıklamaları iki raporda korunmuştur.
+Ayrıntılı denklem-kod eşlemesi, RO2 örneği ve 12 satırlık makale karşılaştırması [Doğrulama Raporu](Dogrulama_Raporu.md) içindedir.
 
 ## 4. Matematiksel modeller
 
@@ -164,7 +173,7 @@ HDE bütün n=6 ve n=8 koşularında kesin optimuma ulaşmıştır. Büyük boyu
 
 Knapsack'te sabit F=0.5 ayrı beşer koşuyla denenmiştir. K150, K250 ve K3100 ortalama sapmaları %0.2017, %0.2015, %1.8735'tir. Bu sınırlı sonuçlar uyarlamalı F'nin bütün problemlerde üstün olduğu iddiasına dönüşmez. Eski sonuçlar korunur.
 
-## 8.4. Eşleştirilmiş HDE_Y incelemesi
+### 8.4. Eşleştirilmiş HDE_Y incelemesi
 
 Önceden kayıtlı 30 örneğin bütün 150 HDE tohum eşleşmesi kullanıldı. HDE, HDE_Y ve SA yeniden çalıştırıldı: **450 stokastik koşu**, ayrıca UB/NEH için **60 deterministik çalışma**. Her stokastik koşu başlangıç dahil tam 4000 FE kullandı. Kaynak örnek dosyası byte düzeyinde kopyalandı. Temel HDE'nin bütün 150 çözümü önceki tohum kayıtlarıyla aynı bulundu. İşlem sırası yöntemler arasında dönüşümlüdür. Eski sonuç klasörlerine yazılmadı.
 
@@ -241,11 +250,11 @@ Tanılama ölçümü ek rastgele sayı veya amaç değerlendirmesi üretmez. Tem
 
 ## 11. Doğruluk ve tekrarlanabilirlik
 
-Kaynak PDF'lerin bütün 25 ve 15 sayfası incelenmiş, kritik denklemler ve algoritmalar görsel olarak kontrol edilmiştir. Kapasite, kâr, permütasyon, hazır olma, çakışmama, gerçek FE ve son değerler denetlenmiştir. On iki küçük sıralama örneği bağımsız tam taramayla yeniden kontrol edilmiştir. Dört Python dosyası terminalde çalıştırılmıştır.
+Önceki doğrulama sürecinde kaynak PDF'lerin bütün 25 ve 15 sayfası incelenmiş, kritik denklemler ve algoritmalar görsel olarak kontrol edilmiştir. Kapasite, kâr, permütasyon, hazır olma, çakışmama, gerçek FE ve son değerler denetlenmiştir. On iki küçük sıralama örneği bağımsız tam taramayla yeniden kontrol edilmiştir. Dört Python dosyası terminalde çalıştırılmıştır.
 
 Önceki denetimde RO2 sayısal kapasite ihlali, sonsuz amaç değeri, DP boyut/taşma hatası, karışabilir Kiril parametresi, yinelenen boyutların bağımsız sayılması ve eski/yarım çıktıların karışması giderilmiştir. Denetim özeti [kontrol_ozeti.json](../sonuclar/kontroller/kontrol_ozeti.json) içindedir. Bu sonuçlar ayrı bir büyük ölçekli benchmark serisi olarak sunulmaz.
 
-Yeni deneyler parametreleri, tohumları, kaynak örnek/kod SHA256 bilgilerini ve tamamlanma durumunu saklar. Eşleştirilmiş karşılaştırma dolu klasörü kullanmayı reddederek önceki sonuçları korur. Kaynak makaleler çıktı klasörü olarak seçilemez. Aynı sürüm ve tohumlarla sayısal sonuçlar yeniden üretilir; duvar süresi aynı olmak zorunda değildir.
+Yeni deneyler parametreleri, tohumları, kaynak örnek/kod SHA256 bilgilerini ve tamamlanma durumunu saklar. Bütün deneyler dolu çıktı klasörünü reddeder; yeni çalıştırmalarda `--cikti` ile yeni veya boş bir klasör seçilir. Kaynak makaleler çıktı klasörü olarak seçilemez. Aynı sürüm ve tohumlarla sayısal sonuçlar yeniden üretilir; duvar süresi aynı olmak zorunda değildir.
 
 ## 12. Sonuç
 

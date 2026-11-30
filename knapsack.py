@@ -1,7 +1,7 @@
 """KP01 için HDE: DOI 10.1016/j.jksuci.2024.102093, Bölüm 4.2 ve 5.
 
-Makaledeki belirsizlikler ve açık uygulama kararları README'de açıklanır.
-Nesne/class kullanılmaz; sonuçlar sözlük olarak döndürülür.
+Makaledeki belirsizlikler ve açık uygulama kararları
+raporlar/Dogrulama_Raporu.md dosyasında açıklanır.
 """
 
 import math
