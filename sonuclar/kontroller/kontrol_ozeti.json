@@ -1,0 +1,138 @@
+{
+  "denetim_turu": "Yeniden matematik, sayisal sonuc ve deney protokolu denetimi",
+  "guncel_kod_sha256": {
+    "deneyler.py": "9ed44257f7f7a2d6a47acded5ba9edfd1ac5ed5530d7c195d1be8df4d2025879",
+    "dogrulama.py": "48b6cb636b3ba23a76fe32adc757f5325c4a697343e45af7f2e58dcae9affaaf",
+    "knapsack.py": "91fd3312d95deae1e1011b1e2697e07005d4814e588375a0b6f5ddaa70c13e66",
+    "scheduling.py": "ed91e803485e04a88544146c5d86afcfcf84101dade92f51e403b69f30180a32"
+  },
+  "duzeltilen_hatalar": [
+    "RO2 basamak kaybi ile kapasite ihlali",
+    "Sonlu girdiden sonsuz amac",
+    "DP boyut/uzunluk ve int64 tasmasi",
+    "Kiril uretec parametresi",
+    "Tekrarli is boyutlarinin bagimsiz sayilmasi",
+    "Eski/yeni/yarim ciktilarin karismasi",
+    "Gecersiz parametrelerin gec reddi",
+    "Yeni deneylerde kosu bazli yakinlasma kaydi eksikligi"
+  ],
+  "sonuclar": {
+    "knapsack": {
+      "gecerli_ham_cozum": 240,
+      "ozet_kontrol": "GECTI",
+      "ara_kosu_yakinsama_SD": "DOGRULANAMADI - eski kosu bazli ara gecmis yok",
+      "kontrollu_hiz_ustunlugu": "DOGRULANMADI"
+    },
+    "knapsack_F05": {
+      "gecerli_ham_cozum": 15,
+      "ozet_kontrol": "GECTI",
+      "ara_kosu_yakinsama_SD": "DOGRULANAMADI - eski kosu bazli ara gecmis yok",
+      "kontrollu_hiz_ustunlugu": "DOGRULANMADI"
+    },
+    "scheduling": {
+      "ornek": 30,
+      "gecerli_ham_cozum": 360,
+      "kayitli_seyrek_kosu_egrisi": 300,
+      "ozet_ve_kisit_kontrol": "GECTI",
+      "buyuk_boyutta_optimum": "KANITLANMADI - BKS",
+      "kontrollu_hiz_ustunlugu": "DOGRULANMADI"
+    },
+    "scheduling_makale_butcesi": {
+      "ornek": 9,
+      "gecerli_ham_cozum": 72,
+      "kayitli_seyrek_kosu_egrisi": 54,
+      "ozet_ve_kisit_kontrol": "GECTI",
+      "buyuk_boyutta_optimum": "KANITLANMADI - BKS",
+      "kontrollu_hiz_ustunlugu": "DOGRULANMADI"
+    }
+  },
+  "50bin_FE_tekrar": {
+    "problem": 12,
+    "tohum_problem_basina": 1,
+    "eski_bit_ve_deger_eslesmesi": "12/12",
+    "240_kosunun_tamami_tekrar_calistirildi": false
+  },
+  "yeni_knapsack_ara_gecmis": {
+    "ham_nokta": 3006,
+    "yeniden_hesaplanan_ortalama_SD_noktasi": 1503,
+    "sonuc": "GECTI"
+  },
+  "makaleler": {
+    "degistirilmedi": true,
+    "sha256": [
+      "F2B1890C72CD8BBCC65289B71D386A142B1621A025A2D36BBF409D9DECBBC46A",
+      "677CC9BBDE04ECD0529E55322E05234F904AFC7AD3D49BFB64FC4EA8E644CF3A"
+    ],
+    "okunan_sayfa_sayilari": [
+      25,
+      15
+    ]
+  },
+  "bagimsiz_ek_testler": {
+    "RO2_tamsayi_KP01": 1000,
+    "RO2_tamsayi_MKP": 1000,
+    "RO2_ondalik_uygunluk": 20000,
+    "scheduling_kucuk_kesin_ornek": 42,
+    "scheduling_genotip_fitness_noktasi": 496,
+    "yarim_kosu_ve_eski_dosya_karisma_kontrol": "GECTI",
+    "yinelenen_boyut_ve_gecersiz_parametre": "GECTI"
+  },
+  "tamamlanma": {
+    "ilk_makale_birebir_tekrar": "DOGRULANAMADI",
+    "acik_varsayimlarla_HDE_kodu": "TEST_EDILDI",
+    "scheduling_model_uyarlama": "TEST_EDILDI",
+    "kayitli_alt_deney_sonuclari": "KONTROL_EDILDI",
+    "ikinci_makale_1080_ornek_tam_deney": "CALISTIRILMADI",
+    "bilimsel_makale_formatinda_rapor": "MARKDOWN_HAZIR - raporlar/Proje_Raporu.md",
+    "butunlesik_sunum": "22_SLAYT_MARKDOWN_ICERIK_VERI_NOT_VE7GRAFIK_HAZIR - gercek PPTX uretilmedi",
+    "dogrulama_raporu": "README denetim bolumu ve bu JSON"
+  },
+  "terminal_son_kontrol": {
+    "py_compile_4dosya": "GECTI",
+    "knapsack_dogrudan_ornek": "GECTI",
+    "dogrulama_kontrol": "GECTI",
+    "scheduling_kontrol_ve_ornek": "GECTI",
+    "dogrulama_12benchmark_50000FE_birer_tohum": "GECTI - eski kayitlarla ayni",
+    "deneyler_27ornek_9dagilim": "GECTI -108stokastik kosu",
+    "deneyler_15is_15004FE": "GECTI -3ornek/6stokastik kosu",
+    "guncel_surum_kisa_CLI": "GECTI",
+    "pip_check": "GECTI"
+  },
+  "grafik_denetimi": {
+    "yeniden_cizilen_grafik_sayisi": 8,
+    "gorsel_okunabilirlik": "KONTROL_EDILDI",
+    "veri_kaynagi": "Mevcut CSV kayitlari; yeni tam deney olarak etiketlenmedi",
+    "sinir": "Eski knapsack ara ortalama/SD kosu gecmisleri eksik oldugundan bagimsiz yeniden kurulamadi"
+  },
+  "son_teslim": {
+    "python_dosyasi": 4,
+    "sinif_yeni_modul": false,
+    "knapsack_py_degistirilmedi": true,
+    "kaynak_PDFler_degistirilmedi": true,
+    "temel_HDE_eski_kod_karsilastirmasi": 40,
+    "temel_HDE_eski_kayit_eslesmesi": 150,
+    "yeni_eslestirilmis_ornek": 30,
+    "stokastik_kosu": 450,
+    "deterministik_kosu": 60,
+    "HDE_Y_iyi_esit_kotu": [
+      63,
+      67,
+      20
+    ],
+    "tanilama_satiri": 2850,
+    "gercek_FE_cagrisi_tek_cift_butce": "GECTI",
+    "temiz_kopyada_benchmark_indirme_SHA256_ve_calistirma": "GECTI - K110",
+    "slayt_ve_konusma_notu": [
+      22,
+      22
+    ],
+    "sunum_grafigi": 7,
+    "bagimliliklar": {
+      "numpy": "2.5.5",
+      "matplotlib": "3.11.2"
+    },
+    "github_repo_push_lisans_secimi": "YAPILMADI",
+    "tam_1080_ornek": "CALISTIRILMADI",
+    "yazar_HDE_birebir": "DOGRULANAMADI"
+  }
+}

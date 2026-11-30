@@ -1,0 +1,13 @@
+﻿ornek,n,optimum,sure_s,FE,cozum,yontem
+n6_b1_r1_o1,6,1117.2693188579815,0.003122299909591675,720,1 2 3 0 4 5,Tum permutasyonlar; makalenin BB algoritmasi degil
+n6_b1_r1_o2,6,1220.278866916356,0.0033030000049620867,720,5 1 2 3 4 0,Tum permutasyonlar; makalenin BB algoritmasi degil
+n6_b2_r2_o1,6,2739.62200696005,0.004706300096586347,720,0 3 2 1 5 4,Tum permutasyonlar; makalenin BB algoritmasi degil
+n6_b2_r2_o2,6,2011.400106973531,0.008401599945500493,720,4 3 5 2 1 0,Tum permutasyonlar; makalenin BB algoritmasi degil
+n6_b3_r3_o1,6,1666.2779854171947,0.008035700069740415,720,1 2 3 0 4 5,Tum permutasyonlar; makalenin BB algoritmasi degil
+n6_b3_r3_o2,6,1492.0213317910327,0.008169200038537383,720,0 5 4 3 1 2,Tum permutasyonlar; makalenin BB algoritmasi degil
+n8_b1_r1_o1,8,677.2289968104536,0.29065939993597567,40320,2 7 6 3 5 0 1 4,Tum permutasyonlar; makalenin BB algoritmasi degil
+n8_b1_r1_o2,8,1721.14078512375,0.5137054999358952,40320,2 0 1 5 3 7 6 4,Tum permutasyonlar; makalenin BB algoritmasi degil
+n8_b2_r2_o1,8,4761.627992521306,0.5456247997935861,40320,4 0 2 7 5 1 6 3,Tum permutasyonlar; makalenin BB algoritmasi degil
+n8_b2_r2_o2,8,5096.47457539816,0.534569599898532,40320,2 7 5 6 1 0 4 3,Tum permutasyonlar; makalenin BB algoritmasi degil
+n8_b3_r3_o1,8,3447.7043297373602,0.39733300008811057,40320,6 4 1 0 3 2 7 5,Tum permutasyonlar; makalenin BB algoritmasi degil
+n8_b3_r3_o2,8,2289.5517997959028,0.31181950005702674,40320,6 2 0 1 4 3 5 7,Tum permutasyonlar; makalenin BB algoritmasi degil

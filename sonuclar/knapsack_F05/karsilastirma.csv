@@ -1,0 +1,4 @@
+﻿problem,n,tekrar,optimum_DP,en_iyi,ortalama,std_ornek,ortalama_sure_s,ortalama_sapma_yuzde,makale_HDE_ortalama_Tablo10,makale_HDE_sure_s_Tablo10,ortalama_eksi_makale,kaynak
+K150,500,5,28857,28857.0,28798.8,49.560064568158104,6.783385860035196,0.20168416675330328,28852.4,0.52,-53.60000000000218,Gercek benchmark aynasi; Tablo4 n/C/F* eslesiyor
+K250,500,5,4566,4559.0,4556.8,1.3038404810405297,9.036780919972808,0.2014892685063473,4555.8,55.87,1.0,Gercek benchmark aynasi; Tablo4 n/C/F* eslesiyor
+K3100,1000,5,14390,14182.0,14120.4,48.15911128748121,12.06289043999277,1.8735232800555968,14390.0,4.34,-269.60000000000036,Gercek benchmark aynasi; Tablo4 n/C/F* eslesiyor

@@ -1,0 +1,73 @@
+{
+  "boyutlar": [
+    6,
+    8,
+    15,
+    30,
+    40
+  ],
+  "ornek_sayisi": 2,
+  "tekrar": 5,
+  "butce": 4000,
+  "N": 30,
+  "Cr": 0.3,
+  "F": "Denklem14-15; sifir paydada0",
+  "t0": 1,
+  "temel_tohum": 2026,
+  "b_araliklari": [
+    [
+      0.05,
+      0.1
+    ],
+    [
+      0.1,
+      0.15
+    ],
+    [
+      0.05,
+      0.15
+    ]
+  ],
+  "r_araliklari": [
+    [
+      1,
+      50
+    ],
+    [
+      50,
+      100
+    ],
+    [
+      1,
+      100
+    ]
+  ],
+  "birlesimler_0_tabanli": [
+    [
+      0,
+      0
+    ],
+    [
+      1,
+      1
+    ],
+    [
+      2,
+      2
+    ]
+  ],
+  "w": "Tamsayi uniform[1,10]",
+  "veri": "Yeni sentetik ornekler; makalenin ozgun ham verileri degil",
+  "adil_butce": "HDE ve SA ayni tam FE; UB dahil. UB/NEH deterministik tek gecis, yapay tekrar yok.",
+  "SA": "PI, exp(-k*delta), eta=1; butce0 ise makalenin1000*n adimi",
+  "kesin": "n<=8 icin n! tam tarama; daha buyuk n icin BKS optimum degil",
+  "std": "Tek ornekte kosular arasi ddof1; boyut ozetinde ornekler arasi ayri std",
+  "python": "3.14.7",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "islemci": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "denetim_durumu": "Onceki ham cozumler, amaclar, ozetler ve kayitli seyrek kosu egrileri kontrol edildi; yeni tam deney degil",
+  "sure_siniri": "Eski kosular baska deney surecleriyle ortustu; kontrollu hiz karsilastirmasi degildir.",
+  "metrik_duzeltmesi": "Yalniz sayisal yuvarlama kaynakli negatif bagil sapmalar0; ham TWCT, sira, tohum, sure degismedi."
+}

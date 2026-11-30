@@ -1,0 +1,31 @@
+{
+  "calisma_durumu": "tamamlandi",
+  "kaynak": "sonuclar/scheduling",
+  "ornek_sayisi": 30,
+  "N": 30,
+  "Cr": 0.3,
+  "F": "Denklem14-15",
+  "yontemler": [
+    "UB",
+    "NEH",
+    "HDE",
+    "HDE_Y",
+    "SA"
+  ],
+  "HDE_Y": "Kabul edilmiş bireyden rastgele bir işi çıkar; diğer bütün ekleme konumlarını aynı FE içinde dene",
+  "protokol": "Kayıtlı bütün HDE tohumları ve FE bütçeleri; HDE/HDE_Y/SA aynı örnek ve bütçe, dönüşümlü sıra",
+  "sinir": "Aynı verilerde yöntem geliştirme; bağımsız test ve istatistiksel üstünlük kanıtı değil. BKS optimum değil.",
+  "sure": "Yeni yöntemler tek süreçte sırayla ölçülür; dış sistem yükü kontrol edilmiyor",
+  "python": "3.14.7",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "kod_sha256": {
+    "knapsack.py": "91fd3312d95deae1e1011b1e2697e07005d4814e588375a0b6f5ddaa70c13e66",
+    "dogrulama.py": "48b6cb636b3ba23a76fe32adc757f5325c4a697343e45af7f2e58dcae9affaaf",
+    "scheduling.py": "ed91e803485e04a88544146c5d86afcfcf84101dade92f51e403b69f30180a32",
+    "deneyler.py": "e13eb0a742dece2037438e0c81aecc66bbd01a72b7d6f3817066425a12c7158f"
+  },
+  "ornekler_sha256": "f9d163945c8280b64f6a47556009652e12578f2c7a6f00370e05567099537561",
+  "stokastik_kosu_sayisi": 450,
+  "grafik_raporlamasi": "Ham450stokastik/60deterministik kayit degistirilmeden karsilastirma.png/yakinsama.png sonradan kayitli CSVlerden uretildi; performans_grafikleri bu islemi yeniden yapar."
+}

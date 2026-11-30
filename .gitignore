@@ -1,0 +1,54 @@
+# Python ortamı ve derleme/araç önbellekleri
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.uv-cache/
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Geçici ve işletim sistemine ait dosyalar
+tmp/
+temp/
+*.tmp
+*.temp
+*.log
+*.bak
+*.swp
+*~
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Gizli bilgiler ve yerel araç ayarları
+.env
+.env.*
+!.env.example
+.aws/
+.ssh/
+.codex/
+.agents/
+*.pem
+*.key
+*.pfx
+*.p12
+credentials*.json
+secrets*.json
+
+# Kaynak PDF'ler yerelde korunur; depoya eklenmez
+/Makaleler/
+/makaleler/
+
+# Üçüncü taraf benchmarkların yeniden dağıtım kapsamı doğrulanamadı.
+# URL ve SHA256 içeren kaynaklar.json paylaşılır, ham eşya dizileri paylaşılmaz.
+/sonuclar/veri/knapsack/knapPI_*.txt
+
+# Çok sayıdaki yerel kontrol çıktısı yerine denetim özeti paylaşılır.
+/sonuclar/kontroller/*
+!/sonuclar/kontroller/kontrol_ozeti.json
+
+# Ön deneme çıktıları yerelde kalır; tamamlanan deney sonuçları paylaşılır.
+/sonuclar/performans_on_deneme/

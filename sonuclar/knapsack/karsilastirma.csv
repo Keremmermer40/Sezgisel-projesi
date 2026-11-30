@@ -1,0 +1,13 @@
+﻿problem,n,tekrar,optimum_DP,en_iyi,ortalama,std_ornek,ortalama_sure_s,ortalama_sapma_yuzde,makale_HDE_ortalama_Tablo10,makale_HDE_sure_s_Tablo10,ortalama_eksi_makale,kaynak
+K110,100,20,9147,9147.0,9147.0,0.0,3.7244731850223616,0.0,9147.0,0.0,0.0,Gercek benchmark aynasi; Tablo4 n/C/F* eslesiyor
+K120,200,20,11238,11238.0,11238.0,0.0,4.259678975015413,0.0,11238.0,0.02,0.0,Gercek benchmark aynasi; Tablo4 n/C/F* eslesiyor
+K150,500,20,28857,28857.0,28855.85,5.142956348249516,4.951419524976518,0.003985168243412189,28852.4,0.52,3.4499999999970896,Gercek benchmark aynasi; Tablo4 n/C/F* eslesiyor
+K1100,1000,20,54503,54503.0,54503.0,0.0,9.357887799991294,0.0,54498.6,2.03,4.400000000001455,Gercek benchmark aynasi; Tablo4 n/C/F* eslesiyor
+K210,100,20,1514,1514.0,1514.0,0.0,4.049808295024559,0.0,1512.8,2.34,1.2000000000000455,Gercek benchmark aynasi; Tablo4 n/C/F* eslesiyor
+K220,200,20,1634,1634.0,1634.0,0.0,3.9991093149990773,0.0,1634.0,0.03,0.0,Gercek benchmark aynasi; Tablo4 n/C/F* eslesiyor
+K250,500,20,4566,4566.0,4564.3,3.5555738303623925,5.019949684978928,0.03723171265877832,4555.8,55.87,8.5,Gercek benchmark aynasi; Tablo4 n/C/F* eslesiyor
+K2100,1000,20,9052,9052.0,9051.15,0.36634754853252327,10.242555985006039,0.009390190013260758,9050.8,107.51,0.3500000000003638,Gercek benchmark aynasi; Tablo4 n/C/F* eslesiyor
+K310,100,20,2397,2397.0,2397.0,0.0,3.992597684962675,0.0,2397.0,0.32,0.0,Gercek benchmark aynasi; Tablo4 n/C/F* eslesiyor
+K320,200,20,2697,2697.0,2697.0,0.0,3.9259218799648807,0.0,2697.0,0.03,0.0,Gercek benchmark aynasi; Tablo4 n/C/F* eslesiyor
+K350,500,20,7117,7117.0,7117.0,0.0,4.886725735024084,0.0,7117.0,1.1,0.0,Gercek benchmark aynasi; Tablo4 n/C/F* eslesiyor
+K3100,1000,20,14390,14390.0,14390.0,0.0,10.03192513998365,0.0,14390.0,4.34,0.0,Gercek benchmark aynasi; Tablo4 n/C/F* eslesiyor

@@ -1,0 +1,27 @@
+{
+  "tekrar": 5,
+  "FE": 50000,
+  "N": 30,
+  "Cr": 0.3,
+  "F": "tablo",
+  "TF": "aday basina 8 TF arasindan uniform",
+  "temel_tohum": 2026,
+  "python": "3.14.7",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "platform": "Windows-11-10.0.26200-SP0",
+  "islemci": "AMD64 Family 25 Model 68 Stepping 1, AuthenticAMD",
+  "FE_tanimi": "Baslangic N + ham aday + RO2 sonrasi; optimumda erken durma yok",
+  "sinir": "N, TF secim sikligi, 0 payda ve ceza makalede belirtilmiyor; F tablosu denklemlerle celisiyor.",
+  "sure": "Bu bilgisayarin duvar saati; MATLAB sureleriyle dogrudan hiz iddiasi yapilamaz.",
+  "veri": "Gercek Pisinger benchmark aynasi; yazarlarin ham kosulari/SD mevcut degil.",
+  "problemler": [
+    "K150",
+    "K250",
+    "K3100"
+  ],
+  "denetim_durumu": "Onceki ham sonuclar ve ozetler yeniden kontrol edildi; yeni tam deney degil",
+  "sure_siniri": "Bu eski kosular baska deney surecleriyle ortustu; kontrollu hiz karsilastirmasi degildir.",
+  "birebir_makale_tekrari": "Dogrulanamadi: yazar kodu/ham kosular yok, F/V3/genotip/N vb. belirsiz",
+  "ara_yakinsama_siniri": "Sadece onceki ortalama/SD kaydi var; kosu bazli ara degerler olmadigi icin ara ortalama/SD bagimsiz dogrulanamadi; son degerler dogrulandi."
+}
