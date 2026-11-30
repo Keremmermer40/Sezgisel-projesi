@@ -1,5 +1,10 @@
 # HDE ile Knapsack ve Tek Makine İş Sıralama
 
+**Hazırlayan:** Hacı Kerem Mermer  
+**Üniversite:** Gazi Üniversitesi  
+**Bölüm:** Bilgisayar Mühendisliği — 3. Sınıf  
+**Ders:** Sezgisel Optimizasyon Algoritmaları
+
 Sezgisel Optimizasyon Algoritmaları dersi için fonksiyon tabanlı Python projesi. HDE, 0/1 knapsack üzerinde yeniden gerçekleştirilir, bilinen optimumlarla denetlenir ve oransal bozulmalı tek makine iş sıralamaya uyarlanır. Dört Python dosyası, NumPy, Matplotlib ve standart kütüphane kullanılır.
 
 ## Kaynak makaleler ve yöntemler
